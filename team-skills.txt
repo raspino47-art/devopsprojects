@@ -4,7 +4,7 @@ Devops Team Skills
 Team Member : Evans A
 Current Role: Datacenter Technician
 Cloud Platform : AWS
-
+Certification: Sec +,  CYSA+, AZ-900, AZ-104
 
 
 
